@@ -1,0 +1,3197 @@
+{
+ "app": "MatterTime",
+ "version": 2,
+ "revision": 1,
+ "updatedAt": "2026-12-04T10:00:00.000Z",
+ "matters": [
+  {
+   "id": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "name": "Supply agreement renegotiation",
+   "number": "ACM-0142",
+   "client": "Acme Corp",
+   "status": "active",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "name": "Distributor dispute",
+   "number": "ACM-0151",
+   "client": "Acme Corp",
+   "status": "active",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "name": "Series B financing",
+   "number": "BGH-0007",
+   "client": "Bluegate Holdings",
+   "status": "active",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "name": "Employee share option plan",
+   "number": "BGH-0011",
+   "client": "Bluegate Holdings",
+   "status": "active",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "name": "Commercial lease review",
+   "number": "OLP-0023",
+   "client": "Orchid Lane Properties",
+   "status": "active",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "8d116ece-1738-f7d9-3d9c-172411e20b8f",
+   "name": "Trade mark filing",
+   "number": "TFS-0002",
+   "client": "Tern & Finch Studio",
+   "status": "active",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  }
+ ],
+ "entries": [
+  {
+   "id": "39263059-f28c-105d-1fb1-7c2390c192cf",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-08-06",
+   "minutes": 150,
+   "narrative": "Reviewing counterparty mark-up of supply agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "3898d190-f9eb-dacc-0cb1-e29c658cda14",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-08-06",
+   "minutes": 6,
+   "narrative": "Coordinating signing logistics",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "8a6a63ec-24ed-e6a4-6b4c-b2424a23d596",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-08-06",
+   "minutes": 12,
+   "narrative": "Call with landlord's counsel",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "1a61dbe2-2e44-158b-ae97-ba94d0eda82f",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-08-06",
+   "minutes": 120,
+   "narrative": "Drafting letter of demand",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "907a70c3-1012-f037-b64c-e4228c38fb29",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-08-06",
+   "minutes": 6,
+   "narrative": "Coordinating signing logistics",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "506bf2ef-c6f8-7718-6d76-b07e881ed162",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-08-07",
+   "minutes": 60,
+   "narrative": "Coordinating signing logistics",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "cb5c7427-3f98-e277-4cbd-87ad5c90a958",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-08-07",
+   "minutes": 18,
+   "narrative": "Call with landlord's counsel",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "86734721-4cdd-2055-930d-6eaf14f4733f",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-08-07",
+   "minutes": 60,
+   "narrative": "Preparing board resolutions",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "830e07bc-1e39-8f10-12bd-4acefaecbd38",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-08-10",
+   "minutes": 48,
+   "narrative": "Drafting letter of demand",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "6bf46c69-7d2c-af82-eeea-cbe226e87555",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-08-10",
+   "minutes": 6,
+   "narrative": "Reviewing option grant letters",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "e01f5057-ca02-135e-92b1-d3f28ede0d7a",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-08-10",
+   "minutes": 36,
+   "narrative": "Revising limitation of liability clause",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "cc011cdd-9474-031b-7f26-144b98289fcd",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-08-10",
+   "minutes": 60,
+   "narrative": "Drafting ESOP rules",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "b2715945-795e-8229-451a-bd81f1d69ed6",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-08-10",
+   "minutes": 150,
+   "narrative": "Reviewing draft lease",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "fe3b890b-93f4-48b3-a5aa-3c814f426dcb",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-08-11",
+   "minutes": 150,
+   "narrative": "Preparing board resolutions",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "58d5563d-ab2c-d31e-e315-128862c33a4f",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-08-11",
+   "minutes": 6,
+   "narrative": "Conference with client on settlement options",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "37dc76fb-0f17-a300-7e62-aa0a1df9fd78",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-08-12",
+   "minutes": 30,
+   "narrative": "Call with client on pricing and termination clauses",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "df1582b0-eab4-77d2-6415-479c65dc9f50",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-08-12",
+   "minutes": 60,
+   "narrative": "Drafting ESOP rules",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "e2257159-4720-771f-8ca8-181166d22876",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-08-12",
+   "minutes": 18,
+   "narrative": "Preparing issues list for negotiation call",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "fc891b4a-6a50-df4d-b4d6-6a3a47469a4d",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-08-12",
+   "minutes": 36,
+   "narrative": "Call with landlord's counsel",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "26bb7dbd-2d1c-9af0-153e-7c2a26a2c0bd",
+   "matterId": "8d116ece-1738-f7d9-3d9c-172411e20b8f",
+   "date": "2026-08-13",
+   "minutes": 24,
+   "narrative": "Advising on class selection",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "2eae05cf-96d0-cc5f-d4c2-8c2e7c26847f",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-08-13",
+   "minutes": 30,
+   "narrative": "Revising limitation of liability clause",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "9c1caaf7-5e87-66ed-88da-f4016b4013ef",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-08-13",
+   "minutes": 120,
+   "narrative": "Revising limitation of liability clause",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "f341e07a-83f7-3f16-dbf4-a8b2b0c4312d",
+   "matterId": "8d116ece-1738-f7d9-3d9c-172411e20b8f",
+   "date": "2026-08-13",
+   "minutes": 120,
+   "narrative": "Advising on class selection",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "def88334-e647-cb8f-74e6-9a5d0dd27a65",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-08-13",
+   "minutes": 150,
+   "narrative": "Coordinating signing logistics",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "a260cd0b-7b45-145c-1a81-682c64e50cad",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-08-14",
+   "minutes": 48,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "298cb3a5-70cc-ec31-3571-810afc132d0d",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-08-14",
+   "minutes": 12,
+   "narrative": "Revising limitation of liability clause",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "26b94c7f-9118-bb16-000f-49c81a358ca0",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-08-14",
+   "minutes": 90,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "dfd43f37-1200-339d-0687-39fa9d1de2a0",
+   "matterId": "8d116ece-1738-f7d9-3d9c-172411e20b8f",
+   "date": "2026-08-14",
+   "minutes": 24,
+   "narrative": "Advising on class selection",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "58ee8571-f499-8d7c-4093-f6dea268aa87",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-08-14",
+   "minutes": 120,
+   "narrative": "Due diligence: material contracts",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "fa529ba3-fe3b-fada-7cf2-0724d953ee26",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-08-17",
+   "minutes": 60,
+   "narrative": "Preparing issues list for negotiation call",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "bfeaa155-1a28-f7b3-24e4-e25a15fc899e",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-08-17",
+   "minutes": 36,
+   "narrative": "Due diligence: material contracts",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "05e999f3-842e-7fc2-2954-0a6eb12aa1f6",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-08-17",
+   "minutes": 24,
+   "narrative": "Coordinating signing logistics",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "06ec41ad-ea05-7543-8b0d-590bb0a844e5",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-08-17",
+   "minutes": 90,
+   "narrative": "Research on termination for convenience",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "d86f40f6-b239-f3c7-174c-77a2dd02de92",
+   "matterId": "8d116ece-1738-f7d9-3d9c-172411e20b8f",
+   "date": "2026-08-17",
+   "minutes": 30,
+   "narrative": "Advising on class selection",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "8857f9a4-3908-f227-c59d-b9165b0ee76f",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-08-18",
+   "minutes": 90,
+   "narrative": "Call with landlord's counsel",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "c9d488b1-cfbf-3360-9cfc-865239194242",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-08-18",
+   "minutes": 24,
+   "narrative": "Drafting letter of demand",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "332dd331-3a0b-9965-cda6-c6fdbd685167",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-08-18",
+   "minutes": 90,
+   "narrative": "Commenting on fit-out and reinstatement provisions",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "ca44eb86-0726-e25c-fd56-a926076b3e36",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-08-18",
+   "minutes": 30,
+   "narrative": "Conference with client on settlement options",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "727d8349-5822-cb77-f4de-2c089aea6429",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-08-19",
+   "minutes": 36,
+   "narrative": "Revising limitation of liability clause",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "325b55dd-7857-2976-3a12-917c1a26f889",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-08-19",
+   "minutes": 36,
+   "narrative": "Call with client on pricing and termination clauses",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "d726c86b-9c3a-23cd-e67a-9b75fc394724",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-08-19",
+   "minutes": 6,
+   "narrative": "Preparing disclosure letter",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "15b40aeb-a4a4-5eff-ccb5-73d95810d60e",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-08-19",
+   "minutes": 150,
+   "narrative": "Reviewing draft lease",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "e39639be-7a60-5a91-3306-98a1c0093492",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-08-20",
+   "minutes": 18,
+   "narrative": "Preparing board resolutions",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "f237e45a-cd02-c5e1-1635-3d03551fd8f9",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-08-20",
+   "minutes": 48,
+   "narrative": "Preparing board resolutions",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "28aaca51-b98c-67c2-15bd-448ff26149ed",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-08-20",
+   "minutes": 18,
+   "narrative": "Drafting shareholders' agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "ce76e9f4-7721-6e9e-e7a4-6309973f7986",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-08-20",
+   "minutes": 150,
+   "narrative": "Call with client on pricing and termination clauses",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "a842bc19-796f-74ad-faf5-5496988af3fb",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-08-20",
+   "minutes": 36,
+   "narrative": "Drafting shareholders' agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "f88c422b-cca2-a92b-03a5-6cc1057a40b2",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-08-21",
+   "minutes": 150,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "fc8e80b3-6f0e-2289-23a5-ef88ef02090b",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-08-21",
+   "minutes": 24,
+   "narrative": "Drafting shareholders' agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "3d93fd4c-804c-25d6-4aff-dcd13678bc8d",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-08-21",
+   "minutes": 120,
+   "narrative": "Revising limitation of liability clause",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "0f977044-218e-0b7b-d58d-cdb46b446806",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-08-21",
+   "minutes": 36,
+   "narrative": "Preparing issues list for negotiation call",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "6bae4b5b-844a-7034-e77f-fe48d0a6ec17",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-08-21",
+   "minutes": 90,
+   "narrative": "Drafting shareholders' agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "df703017-04c9-d78d-82b3-359986048719",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-08-21",
+   "minutes": 60,
+   "narrative": "Drafting shareholders' agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "243d3570-2c1e-ea1f-2659-74a7cc966f46",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-08-24",
+   "minutes": 60,
+   "narrative": "Reviewing counterparty mark-up of supply agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "87ddaeb7-84b2-8054-aead-44b0537390e5",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-08-24",
+   "minutes": 90,
+   "narrative": "Preparing disclosure letter",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "0e8bec94-8f6f-915f-e21b-37ca1b29fc99",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-08-24",
+   "minutes": 24,
+   "narrative": "Drafting ESOP rules",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "73c1cd2c-81f9-8b52-1905-d591c5b2e75a",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-08-24",
+   "minutes": 90,
+   "narrative": "Reviewing correspondence and chronology",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "535b6a43-7178-ba0a-1038-f0b5e998d0ee",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-08-24",
+   "minutes": 120,
+   "narrative": "Reviewing option grant letters",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "73ccef03-46f5-a1b4-b156-d1ad330c16a3",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-08-24",
+   "minutes": 90,
+   "narrative": "Coordinating signing logistics",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "e064a114-85f1-115b-b2ff-f17b3f665ede",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-08-25",
+   "minutes": 30,
+   "narrative": "Coordinating signing logistics",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "231b3e14-7291-35bd-d70a-39d133dcd77f",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-08-25",
+   "minutes": 48,
+   "narrative": "Reviewing draft lease",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "3d9a8079-abd0-d7fb-1292-618550e40d54",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-08-25",
+   "minutes": 48,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "e5a3863e-1f52-5265-c8b0-07ee4d82feac",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-08-25",
+   "minutes": 18,
+   "narrative": "Revising limitation of liability clause",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "77bd891f-f7b1-03df-2323-1e1ee2015522",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-08-25",
+   "minutes": 24,
+   "narrative": "Reviewing counterparty mark-up of supply agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "d51b1815-aaf7-19f3-fd68-373b29acf1a5",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-08-26",
+   "minutes": 24,
+   "narrative": "Reviewing draft lease",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "56d050cd-6760-1367-83fe-b17bfe7b8ae4",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-08-26",
+   "minutes": 48,
+   "narrative": "Drafting ESOP rules",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "04fcd555-5daf-106d-b8de-e081179a071e",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-08-26",
+   "minutes": 36,
+   "narrative": "Conference with client on settlement options",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "84768b8c-54dd-0ba5-6264-67ba04a10547",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-08-26",
+   "minutes": 120,
+   "narrative": "Due diligence: material contracts",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "eb25f8a1-fc2e-6a59-1ce3-bc0c10755c97",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-08-26",
+   "minutes": 24,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "2e7a26e9-c76c-603f-e7e8-f9f60a227385",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-08-27",
+   "minutes": 30,
+   "narrative": "Drafting letter of demand",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "d1a89b37-ad0c-9bb6-e952-6a69d97e967b",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-08-27",
+   "minutes": 30,
+   "narrative": "Commenting on fit-out and reinstatement provisions",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "b34e8ece-7e9e-e51d-9212-824c83c8cb28",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-08-28",
+   "minutes": 36,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "6ce193c2-2eef-a279-b02e-3d8dccb1c51d",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-08-28",
+   "minutes": 12,
+   "narrative": "Research on termination for convenience",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "42b38755-cd37-880e-16ac-4191a26aa0ae",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-08-28",
+   "minutes": 12,
+   "narrative": "Call with landlord's counsel",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "02f4b342-742a-8063-1f26-42aadcded204",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-08-31",
+   "minutes": 36,
+   "narrative": "Preparing issues list for negotiation call",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "0b0f873b-2114-e068-9f27-f52c449274d2",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-08-31",
+   "minutes": 90,
+   "narrative": "Call with landlord's counsel",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "430b91ed-2954-ba5c-f81e-54dd1c0502c6",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-08-31",
+   "minutes": 6,
+   "narrative": "Call with client on pricing and termination clauses",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "c26e7a42-87f5-3ddd-4e14-d571a0f096da",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-09-01",
+   "minutes": 24,
+   "narrative": "Commenting on fit-out and reinstatement provisions",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "58d50f1b-4540-f426-2d8a-d8c0ac127e93",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-09-01",
+   "minutes": 6,
+   "narrative": "Due diligence: material contracts",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "8d118e37-8172-8a07-bbab-27f604b8157d",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-09-01",
+   "minutes": 24,
+   "narrative": "Preparing issues list for negotiation call",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "a66d58b5-d1a4-c01e-a887-ae221b35411b",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-09-02",
+   "minutes": 48,
+   "narrative": "Call with landlord's counsel",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "f86664ae-64a1-49f5-e383-8b9ed5a9422a",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-09-02",
+   "minutes": 90,
+   "narrative": "Due diligence: material contracts",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "32d90dcd-57bb-7d97-3ac4-da9afb813921",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-09-02",
+   "minutes": 150,
+   "narrative": "Drafting ESOP rules",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "213bca7f-d644-de2f-0dec-6823fb5c9d56",
+   "matterId": "8d116ece-1738-f7d9-3d9c-172411e20b8f",
+   "date": "2026-09-03",
+   "minutes": 6,
+   "narrative": "Clearance search review",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "29ca862d-6e45-05f5-416e-99b0e13e213e",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-09-03",
+   "minutes": 6,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "aba8b9b3-8185-797c-dedb-9109618177ff",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-09-03",
+   "minutes": 30,
+   "narrative": "Coordinating signing logistics",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "2f733b05-759e-b559-0b94-af3a4b05e1ae",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-09-03",
+   "minutes": 18,
+   "narrative": "Revising limitation of liability clause",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "54348156-f637-a468-5d38-5e064363e5d9",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-09-03",
+   "minutes": 90,
+   "narrative": "Due diligence: material contracts",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "5b491561-37c6-0e98-4f3e-885ee1e437b7",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-09-04",
+   "minutes": 18,
+   "narrative": "Reviewing counterparty mark-up of supply agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "80b5244a-4767-e1fa-7982-3eb21579da0a",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-09-04",
+   "minutes": 150,
+   "narrative": "Drafting letter of demand",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "43a08f06-1742-0e94-0144-702bc6b789ef",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-09-04",
+   "minutes": 12,
+   "narrative": "Call with client on pricing and termination clauses",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "4de2f8ad-4cb5-9aa7-05c2-2d3f64dbc8d3",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-09-07",
+   "minutes": 150,
+   "narrative": "Drafting shareholders' agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "c0236e49-da6e-6d8e-8778-f742f527b5c2",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-09-07",
+   "minutes": 18,
+   "narrative": "Preparing issues list for negotiation call",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "26433798-7e83-4904-fc17-3498b87e4e2b",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-09-07",
+   "minutes": 30,
+   "narrative": "Reviewing option grant letters",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "d5d5891f-d329-d65c-0b35-b1de250e7b34",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-09-07",
+   "minutes": 90,
+   "narrative": "Preparing disclosure letter",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "e8ee65a1-23a9-a9da-816b-2332cfed943b",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-09-07",
+   "minutes": 90,
+   "narrative": "Reviewing option grant letters",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "afbc9ca9-d38f-8c45-041d-cd94cdff5a1c",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-09-08",
+   "minutes": 120,
+   "narrative": "Call with landlord's counsel",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "15c891ff-3add-6527-a494-6d15b17dd255",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-09-08",
+   "minutes": 6,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "606a0deb-1adb-ce5d-f5a2-d8795c57532b",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-09-08",
+   "minutes": 60,
+   "narrative": "Reviewing counterparty mark-up of supply agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "3e9b768f-ae40-01e3-880c-b401a0506098",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-09-08",
+   "minutes": 60,
+   "narrative": "Due diligence: material contracts",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "eeb89ff1-bf8e-51aa-11f2-d44dcc35e834",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-09-08",
+   "minutes": 90,
+   "narrative": "Reviewing counterparty mark-up of supply agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "794ec926-bc9e-28ea-bee8-062610e8ad01",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-09-08",
+   "minutes": 30,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "bd65680c-3b11-85d9-3489-22d7c1a624dc",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-09-09",
+   "minutes": 150,
+   "narrative": "Preparing issues list for negotiation call",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "e91457db-7aa0-68f1-13a5-397f61ef7bd1",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-09-09",
+   "minutes": 150,
+   "narrative": "Due diligence: material contracts",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "32c32444-a48c-1d5c-a1fe-b6249df2025f",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-09-09",
+   "minutes": 12,
+   "narrative": "Reviewing option grant letters",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "b16107f1-be43-7c7b-a6ca-f4a341023aed",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-09-09",
+   "minutes": 30,
+   "narrative": "Call with client on pricing and termination clauses",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "ac084ba5-f8f6-59ac-44ce-4ab37c5d42dc",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-09-10",
+   "minutes": 12,
+   "narrative": "Drafting shareholders' agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "491961a1-843b-aee9-b578-909c4a7591f2",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-09-10",
+   "minutes": 60,
+   "narrative": "Preparing disclosure letter",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "33020ccd-8c90-473e-e4c7-17fdfe48ef63",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-09-11",
+   "minutes": 30,
+   "narrative": "Drafting ESOP rules",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "13932904-757f-1cba-4a22-7f39047b2c10",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-09-11",
+   "minutes": 90,
+   "narrative": "Commenting on fit-out and reinstatement provisions",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "f21201e4-eaa3-556c-35b7-e44863087e52",
+   "matterId": "8d116ece-1738-f7d9-3d9c-172411e20b8f",
+   "date": "2026-09-11",
+   "minutes": 24,
+   "narrative": "Clearance search review",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "4305e986-8629-2bb5-bf5b-411b24491df6",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-09-11",
+   "minutes": 36,
+   "narrative": "Drafting shareholders' agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "e3096619-4791-c2e9-823d-11eda1b501d6",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-09-11",
+   "minutes": 12,
+   "narrative": "Due diligence: material contracts",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "065b8c35-64e2-7602-7c73-b6c9e04b0dce",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-09-14",
+   "minutes": 18,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "4d4ca9c7-67c9-8fb9-7365-06ecae7c8f09",
+   "matterId": "8d116ece-1738-f7d9-3d9c-172411e20b8f",
+   "date": "2026-09-14",
+   "minutes": 18,
+   "narrative": "Preparing trade mark application",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "54d1ac6b-d719-6189-1ef3-ea4450ea7da7",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-09-14",
+   "minutes": 6,
+   "narrative": "Research on termination for convenience",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "321c1744-ed28-79c1-f09c-0afb1ebb0794",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-09-15",
+   "minutes": 6,
+   "narrative": "Call with landlord's counsel",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "63e19869-6495-0dc2-10a2-5b195f49f0fc",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-09-15",
+   "minutes": 120,
+   "narrative": "Reviewing correspondence and chronology",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "dab07929-4670-9312-c172-b2986d94dd6d",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-09-15",
+   "minutes": 6,
+   "narrative": "Research on termination for convenience",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "a28cf7b1-491e-99f5-a977-66fbd5ad5360",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-09-15",
+   "minutes": 18,
+   "narrative": "Call with client on pricing and termination clauses",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "5f93d180-c5ef-5cfb-3099-f27150cb407a",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-09-16",
+   "minutes": 48,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "e02f9a72-e9d6-25c9-6669-2158a1826327",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-09-16",
+   "minutes": 90,
+   "narrative": "Call with landlord's counsel",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "bb7b738e-eef7-95cd-0caa-761214a0b00b",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-09-16",
+   "minutes": 48,
+   "narrative": "Preparing issues list for negotiation call",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "4944f2ce-de96-2a6d-a4fd-57c523797d45",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-09-16",
+   "minutes": 60,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "48208231-57fa-49e5-6a34-b37178e10e70",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-09-17",
+   "minutes": 30,
+   "narrative": "Revising limitation of liability clause",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "67fd5499-429a-7079-a71f-11b2f9ee8bc8",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-09-17",
+   "minutes": 150,
+   "narrative": "Drafting ESOP rules",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "1ea77228-64f5-4969-ab3b-74fe8eaca288",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-09-17",
+   "minutes": 18,
+   "narrative": "Drafting letter of demand",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "7f405bc8-cfd3-dd72-e7ec-fd0c8027a2a2",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-09-17",
+   "minutes": 90,
+   "narrative": "Call with client on pricing and termination clauses",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "73309b95-c25e-114f-ff18-fe335534a034",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-09-17",
+   "minutes": 48,
+   "narrative": "Drafting shareholders' agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "578a60d8-2cb8-d14c-1739-10e33e7c6567",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-09-17",
+   "minutes": 90,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "33bf9157-91d2-77f2-cf32-1d634223b8aa",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-09-18",
+   "minutes": 6,
+   "narrative": "Preparing issues list for negotiation call",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "607a4732-35c2-e229-862f-e231beef67fb",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-09-18",
+   "minutes": 30,
+   "narrative": "Due diligence: material contracts",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "f7ba38b6-9304-106e-470b-4fad7f867d5f",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-09-18",
+   "minutes": 36,
+   "narrative": "Drafting ESOP rules",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "dce47b21-ca51-e152-a12f-3a94877b55cb",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-09-18",
+   "minutes": 24,
+   "narrative": "Drafting ESOP rules",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "7223c68a-a552-9b05-6656-7bc4627292f8",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-09-21",
+   "minutes": 48,
+   "narrative": "Commenting on fit-out and reinstatement provisions",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "209342ca-0595-5fb9-f7d1-7ebddf75c883",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-09-21",
+   "minutes": 6,
+   "narrative": "Commenting on fit-out and reinstatement provisions",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "f7e147fd-7928-1c19-cde3-47abe54c5de6",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-09-21",
+   "minutes": 120,
+   "narrative": "Preparing board resolutions",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "ed9bf0b6-ed44-8d4e-ee24-1c43643ab9e2",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-09-21",
+   "minutes": 90,
+   "narrative": "Preparing issues list for negotiation call",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "26edf1bd-2785-5798-394a-fbe91bea705e",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-09-22",
+   "minutes": 90,
+   "narrative": "Reviewing counterparty mark-up of supply agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "d8b4c831-a5b8-9b2f-b374-fab6b8c3a4d2",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-09-22",
+   "minutes": 60,
+   "narrative": "Reviewing draft lease",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "202ab6fa-c844-b8fd-0059-865a0a1fb43b",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-09-22",
+   "minutes": 24,
+   "narrative": "Coordinating signing logistics",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "f662222e-4dc4-ac8c-b70b-a858a53fddc9",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-09-22",
+   "minutes": 18,
+   "narrative": "Call with landlord's counsel",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "c38b48a2-b2d6-43a2-6ffb-726aa2e3f93a",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-09-22",
+   "minutes": 12,
+   "narrative": "Reviewing counterparty mark-up of supply agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "635956be-3113-5de9-9538-57d7f18bde0e",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-09-23",
+   "minutes": 30,
+   "narrative": "Drafting letter of demand",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "4d307fe4-8998-0c50-02ad-9d2b004b7fd0",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-09-23",
+   "minutes": 60,
+   "narrative": "Commenting on fit-out and reinstatement provisions",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "86ba22dd-79ad-8999-3e0b-25cde23f03cc",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-09-24",
+   "minutes": 24,
+   "narrative": "Coordinating signing logistics",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "a64f7613-b464-2ea4-696c-63d6f5ead065",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-09-24",
+   "minutes": 30,
+   "narrative": "Reviewing counterparty mark-up of supply agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "a5acd341-aca9-9fd0-e285-6ec67f914286",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-09-24",
+   "minutes": 48,
+   "narrative": "Reviewing counterparty mark-up of supply agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "5ec69be3-ecd7-570b-6ca0-6496aad7c7c0",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-09-24",
+   "minutes": 24,
+   "narrative": "Preparing issues list for negotiation call",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "aebcb0aa-5cc0-ff06-6ba9-9d01b7e49f36",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-09-25",
+   "minutes": 48,
+   "narrative": "Drafting ESOP rules",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "813fb5cd-d85b-bb6b-bd37-929d4ac7ccc3",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-09-25",
+   "minutes": 12,
+   "narrative": "Call with client on pricing and termination clauses",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "31a59c4a-d1eb-d086-c40f-36094fcc9a5c",
+   "matterId": "8d116ece-1738-f7d9-3d9c-172411e20b8f",
+   "date": "2026-09-28",
+   "minutes": 24,
+   "narrative": "Preparing trade mark application",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "1be7f3cf-4b80-b828-e3ab-6283c2ae35d2",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-09-28",
+   "minutes": 120,
+   "narrative": "Preparing issues list for negotiation call",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "6ac26ae0-7c2c-6a87-392b-c552e57f7691",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-09-28",
+   "minutes": 150,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "0dea6e4e-64b9-cb1c-ec03-2e6b25795c18",
+   "matterId": "8d116ece-1738-f7d9-3d9c-172411e20b8f",
+   "date": "2026-09-28",
+   "minutes": 24,
+   "narrative": "Clearance search review",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "b5b94af3-0d45-6be0-6a56-aac3245448c8",
+   "matterId": "8d116ece-1738-f7d9-3d9c-172411e20b8f",
+   "date": "2026-09-28",
+   "minutes": 6,
+   "narrative": "Clearance search review",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "bb93c8eb-506f-68ac-e232-8994b647e8a8",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-09-29",
+   "minutes": 12,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "a70828a7-2f7d-ba08-30d0-a2b8544940e1",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-09-29",
+   "minutes": 90,
+   "narrative": "Call with landlord's counsel",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "60ed33a0-b9b2-53e3-aa18-13454fd3e758",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-09-29",
+   "minutes": 36,
+   "narrative": "Due diligence: material contracts",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "47a164e4-1407-ab33-00bc-22cb1be4a5db",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-09-29",
+   "minutes": 12,
+   "narrative": "Due diligence: material contracts",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "f6da7a63-8fa6-24f7-1fab-5884e29aacea",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-09-29",
+   "minutes": 24,
+   "narrative": "Preparing disclosure letter",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "6eb4fff8-cdce-c408-d26f-1d764f06e95a",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-09-30",
+   "minutes": 12,
+   "narrative": "Drafting ESOP rules",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "eb64c5c4-8aa1-a59c-5f6a-35d9321a6ec1",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-09-30",
+   "minutes": 60,
+   "narrative": "Drafting ESOP rules",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "07c0909c-797b-1538-e5a1-5b79bcc0fd98",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-09-30",
+   "minutes": 150,
+   "narrative": "Conference with client on settlement options",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "0a68013d-679f-2d9e-c444-5aaea01ac23a",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-09-30",
+   "minutes": 48,
+   "narrative": "Reviewing counterparty mark-up of supply agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "31e7aed1-41cb-cc3a-0fdf-7cc6eb8a25fc",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-10-01",
+   "minutes": 12,
+   "narrative": "Revising limitation of liability clause",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "9df24d5e-f429-c622-f52b-254955c0a74d",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-10-01",
+   "minutes": 6,
+   "narrative": "Research on termination for convenience",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "468fb596-ec9a-360c-5105-122ab0882411",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-10-01",
+   "minutes": 30,
+   "narrative": "Drafting ESOP rules",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "a24c8407-ce3f-a028-ea9d-18b298772790",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-10-01",
+   "minutes": 12,
+   "narrative": "Drafting ESOP rules",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "f4ef6142-b72f-ac4a-79a5-fd621b757b20",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-10-01",
+   "minutes": 60,
+   "narrative": "Commenting on fit-out and reinstatement provisions",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "ed97ec76-21f9-1a99-7e54-4d56d096bfd6",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-10-02",
+   "minutes": 60,
+   "narrative": "Reviewing draft lease",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "d2a0169d-4da6-0990-bd0d-8cfeee59b397",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-10-02",
+   "minutes": 18,
+   "narrative": "Call with client on pricing and termination clauses",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "c8a94814-5ca2-c132-75f5-c1a051cdf2f9",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-10-02",
+   "minutes": 120,
+   "narrative": "Reviewing correspondence and chronology",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "3f4f8b9d-28f1-a81b-c0bd-1d8464457ea4",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-10-02",
+   "minutes": 48,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "faf20ac0-2923-22d3-5364-e64d8b6bfeae",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-10-05",
+   "minutes": 48,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "3555d6ae-1586-6ffb-9fe5-e39943cfeadf",
+   "matterId": "8d116ece-1738-f7d9-3d9c-172411e20b8f",
+   "date": "2026-10-05",
+   "minutes": 12,
+   "narrative": "Preparing trade mark application",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "3bf449fd-2c56-4d56-726c-2c95f8dca309",
+   "matterId": "8d116ece-1738-f7d9-3d9c-172411e20b8f",
+   "date": "2026-10-06",
+   "minutes": 18,
+   "narrative": "Preparing trade mark application",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "bf7b6c6c-3c24-96eb-ac92-61f1e429c87c",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-10-06",
+   "minutes": 90,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "911f52dc-4786-8e4a-4b35-4e934b3e90b7",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-10-06",
+   "minutes": 30,
+   "narrative": "Preparing board resolutions",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "3f5783ea-707c-5f3d-32fe-1f3642a55162",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-10-06",
+   "minutes": 18,
+   "narrative": "Call with client on pricing and termination clauses",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "940a3537-e856-6431-e258-d2684806d26f",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-10-06",
+   "minutes": 24,
+   "narrative": "Revising limitation of liability clause",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "86bc2b99-81e0-04fb-3ef6-8756fe111ebc",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-10-07",
+   "minutes": 24,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "012664f6-1a32-7537-097a-5942fdaf4513",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-10-07",
+   "minutes": 60,
+   "narrative": "Drafting shareholders' agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "3b9edacb-4b2e-7245-e07b-59d80a5527a2",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-10-08",
+   "minutes": 12,
+   "narrative": "Reviewing draft lease",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "31b4932c-954c-2fc1-d3f2-e52df9143ef5",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-10-08",
+   "minutes": 12,
+   "narrative": "Revising limitation of liability clause",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "428bf773-9a60-f919-72f9-20262d819d38",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-10-08",
+   "minutes": 150,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "5985ea3f-9eb4-e92e-b5af-4c8a989d181c",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-10-08",
+   "minutes": 24,
+   "narrative": "Reviewing counterparty mark-up of supply agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "fff7ba0d-3437-ccaa-0b4e-7f7c2430ca6d",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-10-08",
+   "minutes": 30,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "02e9c9fb-d093-0b64-3414-c2dce9f8f71f",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-10-09",
+   "minutes": 36,
+   "narrative": "Preparing board resolutions",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "13f38870-4fec-0f40-9efa-c2922f65ab4e",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-10-09",
+   "minutes": 24,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "687dd512-1032-888d-7bc7-1df38c4caa83",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-10-09",
+   "minutes": 12,
+   "narrative": "Commenting on fit-out and reinstatement provisions",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "1755c6de-88b4-09c8-a3a1-6d922790bb01",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-10-09",
+   "minutes": 150,
+   "narrative": "Drafting shareholders' agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "48866d48-fcfd-36d1-68e7-ed23456b312c",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-10-09",
+   "minutes": 150,
+   "narrative": "Due diligence: material contracts",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "9107756f-bece-7145-4ff6-f2c50d25f954",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-10-09",
+   "minutes": 36,
+   "narrative": "Preparing disclosure letter",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "5d20c6a6-cd5e-4aa0-ff22-82e6c4440054",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-10-12",
+   "minutes": 150,
+   "narrative": "Call with client on pricing and termination clauses",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "018120f8-f126-1642-3423-880b67ac56f8",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-10-12",
+   "minutes": 48,
+   "narrative": "Drafting shareholders' agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "93ea6a94-67fd-e1c3-172a-390ad203acfe",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-10-12",
+   "minutes": 36,
+   "narrative": "Preparing disclosure letter",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "8d323d9e-0d3b-e8ee-03cc-2f9b21460c5a",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-10-12",
+   "minutes": 18,
+   "narrative": "Reviewing option grant letters",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "9f48250d-92a7-3f9d-16ca-be32658f62d1",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-10-12",
+   "minutes": 36,
+   "narrative": "Call with landlord's counsel",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "856aab1d-296c-b08c-4886-058b5912eb60",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-10-13",
+   "minutes": 18,
+   "narrative": "Reviewing counterparty mark-up of supply agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "caca003c-ce08-43c2-c0e9-08a87d920a56",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-10-13",
+   "minutes": 24,
+   "narrative": "Revising limitation of liability clause",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "e9ad2bc7-f9bd-6bbb-0b22-a431f16d68f3",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-10-13",
+   "minutes": 60,
+   "narrative": "Revising limitation of liability clause",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "1617643b-634d-1952-a2e8-fec0ed19557a",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-10-13",
+   "minutes": 120,
+   "narrative": "Call with client on pricing and termination clauses",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "678c4cb9-9efd-55d2-38d9-e9abdb495244",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-10-13",
+   "minutes": 120,
+   "narrative": "Drafting shareholders' agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "0aadacf0-37d7-d190-90bf-d7922ed6d460",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-10-13",
+   "minutes": 48,
+   "narrative": "Call with landlord's counsel",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "f87f4a4d-3f3f-4072-2643-7a8e1f80a4e8",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-10-14",
+   "minutes": 24,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "09c2cd73-ac18-cd4e-c1e8-fb16d7ad18a7",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-10-14",
+   "minutes": 150,
+   "narrative": "Commenting on fit-out and reinstatement provisions",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "d958b1e6-8cd0-3260-74aa-f340997a20be",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-10-14",
+   "minutes": 150,
+   "narrative": "Revising limitation of liability clause",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "a8a9ea62-63a3-66aa-6cfd-49403fcf6d85",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-10-15",
+   "minutes": 36,
+   "narrative": "Conference with client on settlement options",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "9e6fb2b7-00e5-e813-05fb-ec3a2dc378f2",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-10-15",
+   "minutes": 60,
+   "narrative": "Preparing disclosure letter",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "d1a80888-c7ac-6f37-9e5a-f2a4c379023e",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-10-15",
+   "minutes": 60,
+   "narrative": "Call with client on pricing and termination clauses",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "20e27c17-112e-d1df-1b69-567e667cd60b",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-10-15",
+   "minutes": 36,
+   "narrative": "Commenting on fit-out and reinstatement provisions",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "8299ed6e-811c-8fa7-7124-c205cd625a7f",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-10-15",
+   "minutes": 150,
+   "narrative": "Reviewing correspondence and chronology",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "50505652-bbc5-5c33-ec10-72ee150dbf6a",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-10-16",
+   "minutes": 90,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "a71a56c6-60bb-9aee-e516-093181012ad6",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-10-16",
+   "minutes": 18,
+   "narrative": "Reviewing counterparty mark-up of supply agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "1c0df645-d0a3-2611-b14a-ed54bb69e1f0",
+   "matterId": "8d116ece-1738-f7d9-3d9c-172411e20b8f",
+   "date": "2026-10-19",
+   "minutes": 24,
+   "narrative": "Clearance search review",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "cf9d5d05-f4e6-4fe6-49b2-9bbe7deb30ad",
+   "matterId": "8d116ece-1738-f7d9-3d9c-172411e20b8f",
+   "date": "2026-10-19",
+   "minutes": 18,
+   "narrative": "Advising on class selection",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "40918a58-c194-ff53-9c46-199259d4697f",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-10-20",
+   "minutes": 18,
+   "narrative": "Revising limitation of liability clause",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "74d6d11f-d0cc-e893-e7b2-27e94665ea19",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-10-20",
+   "minutes": 18,
+   "narrative": "Commenting on fit-out and reinstatement provisions",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "9785f4f8-3554-ada8-7ae8-5484eb7f1414",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-10-20",
+   "minutes": 30,
+   "narrative": "Coordinating signing logistics",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "2e9dde73-32ed-df6f-096d-e4215f4ce302",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-10-21",
+   "minutes": 48,
+   "narrative": "Call with client on pricing and termination clauses",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "e539cb16-53ec-4b93-adff-81654737fed1",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-10-21",
+   "minutes": 48,
+   "narrative": "Drafting shareholders' agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "87dd58d9-c4ad-1006-1d75-cc2343abd7ad",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-10-21",
+   "minutes": 6,
+   "narrative": "Call with landlord's counsel",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "8e2048dc-73fa-5648-df79-c9eef755edba",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-10-21",
+   "minutes": 90,
+   "narrative": "Call with landlord's counsel",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "fe3245fe-4085-2477-1ac7-a46ce566e133",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-10-21",
+   "minutes": 90,
+   "narrative": "Reviewing option grant letters",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "43c6ed1e-5f18-6904-cc34-2416bce88796",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-10-21",
+   "minutes": 48,
+   "narrative": "Commenting on fit-out and reinstatement provisions",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "71395e71-14d5-aea4-c3bf-64e954b13301",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-10-22",
+   "minutes": 24,
+   "narrative": "Call with client on pricing and termination clauses",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "d1e0014e-4bdf-c851-0c5c-d43bf53e2c38",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-10-22",
+   "minutes": 90,
+   "narrative": "Due diligence: material contracts",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "95fb98f9-decb-c10b-fbeb-0a98f748f931",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-10-22",
+   "minutes": 150,
+   "narrative": "Research on termination for convenience",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "263cc4dc-38bd-3c69-08a6-ab0fbf433e03",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-10-22",
+   "minutes": 30,
+   "narrative": "Reviewing option grant letters",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "e542453d-5d35-9777-833e-dd4b6aed8872",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-10-22",
+   "minutes": 6,
+   "narrative": "Drafting shareholders' agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "05b4c425-0bab-5f9f-a732-1d319cce12d5",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-10-22",
+   "minutes": 6,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "88bba317-5b6e-48b0-85e9-251c1b3a953c",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-10-23",
+   "minutes": 24,
+   "narrative": "Conference with client on settlement options",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "5dc18bce-3445-6d5b-223b-e9e796ceb525",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-10-23",
+   "minutes": 120,
+   "narrative": "Preparing disclosure letter",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "3e5bcce6-cd2f-4934-efc4-6c08039cd862",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-10-23",
+   "minutes": 18,
+   "narrative": "Preparing issues list for negotiation call",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "aa5c6817-df0c-92b9-250a-82a2a361bca2",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-10-23",
+   "minutes": 30,
+   "narrative": "Preparing issues list for negotiation call",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "a51b453f-0e5e-928c-02f1-679ef7962f83",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-10-23",
+   "minutes": 90,
+   "narrative": "Commenting on fit-out and reinstatement provisions",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "efe98772-9a14-e75a-7199-e0b39416c610",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-10-23",
+   "minutes": 90,
+   "narrative": "Preparing disclosure letter",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "88122e14-0fc0-5531-0b43-b6dd001a2fd3",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-10-26",
+   "minutes": 6,
+   "narrative": "Preparing issues list for negotiation call",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "c7642bde-e967-ebdb-0ef1-f01228c26bb2",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-10-26",
+   "minutes": 12,
+   "narrative": "Reviewing counterparty mark-up of supply agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "246b9480-327f-82f8-f0e0-2c42a82409f1",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-10-26",
+   "minutes": 48,
+   "narrative": "Drafting shareholders' agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "6a4d76e6-a43d-ede7-a5c8-e5c581c75bab",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-10-27",
+   "minutes": 120,
+   "narrative": "Drafting shareholders' agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "0c69e424-a03f-2a2b-4cde-3e5a10530be2",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-10-27",
+   "minutes": 60,
+   "narrative": "Coordinating signing logistics",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "e989da51-bec4-9ab4-6fc8-20d2d82cba01",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-10-27",
+   "minutes": 60,
+   "narrative": "Reviewing counterparty mark-up of supply agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "ff21dd5a-39d7-c140-2ce6-78fe73d63426",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-10-27",
+   "minutes": 12,
+   "narrative": "Preparing board resolutions",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "e42a872f-55e4-615b-1f8e-652109eff2b4",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-10-27",
+   "minutes": 30,
+   "narrative": "Reviewing counterparty mark-up of supply agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "af8c3e74-6fa1-26a8-ade2-56558dc508c6",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-10-27",
+   "minutes": 90,
+   "narrative": "Research on termination for convenience",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "15de2868-378d-04ea-e4e8-d8d2f71377dc",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-10-28",
+   "minutes": 90,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "be6ed515-d77b-26d3-3c71-a896e79a95aa",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-10-28",
+   "minutes": 24,
+   "narrative": "Call with client on pricing and termination clauses",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "63825046-e152-7ae4-3122-c81553add817",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-10-28",
+   "minutes": 36,
+   "narrative": "Reviewing option grant letters",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "ebf3153c-a175-4ba6-da17-f2fbe85666f3",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-10-28",
+   "minutes": 150,
+   "narrative": "Preparing issues list for negotiation call",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "06c9cd95-db86-9c8a-01a2-3b4eb2971b77",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-10-29",
+   "minutes": 48,
+   "narrative": "Call with landlord's counsel",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "36436924-ca09-2b18-4ec8-c223e27f8be8",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-10-29",
+   "minutes": 48,
+   "narrative": "Reviewing counterparty mark-up of supply agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "06e315e3-086d-06d8-2504-2c3d2bea714d",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-10-29",
+   "minutes": 12,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "244fbafc-fa37-6a6e-5848-fc64296c764d",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-10-29",
+   "minutes": 6,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "0aeade9b-a245-d658-a4bf-58e7b14fe2d6",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-10-29",
+   "minutes": 12,
+   "narrative": "Reviewing counterparty mark-up of supply agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "d14bb7f5-3306-1fbc-5d08-2eeac3034515",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-10-30",
+   "minutes": 90,
+   "narrative": "Call with landlord's counsel",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "b6143f78-ea16-b18f-c17a-4f81de27a24e",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-10-30",
+   "minutes": 48,
+   "narrative": "Reviewing counterparty mark-up of supply agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "f30224c5-08d0-323c-08ab-17151caa0c48",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-11-02",
+   "minutes": 150,
+   "narrative": "Reviewing counterparty mark-up of supply agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "7a243b32-4990-c224-a1db-bd89a1ac6036",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-11-02",
+   "minutes": 12,
+   "narrative": "Reviewing draft lease",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "4b61b0fd-347a-7325-a575-3d8bc1e299a3",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-11-02",
+   "minutes": 36,
+   "narrative": "Revising limitation of liability clause",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "4858079e-ee1a-ddc8-41b7-3d5459d4a28c",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-11-03",
+   "minutes": 6,
+   "narrative": "Revising limitation of liability clause",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "80f4edd8-9a1d-3876-f6c8-a64ac4ecbfa2",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-11-03",
+   "minutes": 60,
+   "narrative": "Commenting on fit-out and reinstatement provisions",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "07ffe38e-69b5-2fc2-c9ff-909007ee64fe",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-11-03",
+   "minutes": 48,
+   "narrative": "Coordinating signing logistics",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "0c5166f0-b464-9035-780c-8fb058c6aeea",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-11-03",
+   "minutes": 90,
+   "narrative": "Reviewing option grant letters",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "93151cf9-1744-8971-d3ec-a751dcbbb757",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-11-03",
+   "minutes": 30,
+   "narrative": "Call with client on pricing and termination clauses",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "c021fa1b-c31e-4b97-49d0-4ce533b893a5",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-11-04",
+   "minutes": 6,
+   "narrative": "Reviewing counterparty mark-up of supply agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "cbf93e3f-b1f9-25cb-7dd1-e6c7187f132d",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-11-04",
+   "minutes": 18,
+   "narrative": "Conference with client on settlement options",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "42b50c7c-83e0-3b8d-d4f3-318ef50b7e1d",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-11-04",
+   "minutes": 120,
+   "narrative": "Drafting shareholders' agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "3b4563c7-b311-10c8-f033-b91536f784cc",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-11-04",
+   "minutes": 60,
+   "narrative": "Drafting letter of demand",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "7d83c1df-14b4-b8d8-c44d-a161a2f3bd5d",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-11-04",
+   "minutes": 90,
+   "narrative": "Reviewing counterparty mark-up of supply agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "e44fbd3e-6504-7845-edb2-7a0f66b9aaf9",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-11-05",
+   "minutes": 12,
+   "narrative": "Conference with client on settlement options",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "4d9aa696-34c4-11c3-5f38-1d790671ce23",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-11-05",
+   "minutes": 30,
+   "narrative": "Commenting on fit-out and reinstatement provisions",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "fb7f36ee-611a-245e-2bcd-85d2804dffe8",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-11-05",
+   "minutes": 150,
+   "narrative": "Reviewing draft lease",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "c125516b-9816-2c67-8813-4e5e207b3de0",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-11-05",
+   "minutes": 120,
+   "narrative": "Call with landlord's counsel",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "de3521af-27c3-7e56-8590-3d9753a000dc",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-11-06",
+   "minutes": 60,
+   "narrative": "Research on termination for convenience",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "41d8b452-c5ff-d933-b066-53507055114e",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-11-06",
+   "minutes": 120,
+   "narrative": "Call with client on pricing and termination clauses",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "3ce9a9af-b252-01e9-e297-9619a4880c45",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-11-09",
+   "minutes": 90,
+   "narrative": "Drafting letter of demand",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "d7fa41b8-d397-1494-b402-b288c1364fe5",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-11-09",
+   "minutes": 120,
+   "narrative": "Drafting letter of demand",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "53999ac8-b921-01a2-3f61-7877f98a5a34",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-11-09",
+   "minutes": 120,
+   "narrative": "Reviewing option grant letters",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "42396323-3074-38e6-f4ae-dd0253fcba58",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-11-10",
+   "minutes": 12,
+   "narrative": "Call with client on pricing and termination clauses",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "26a55215-625d-165b-3207-d5a31a04f280",
+   "matterId": "8d116ece-1738-f7d9-3d9c-172411e20b8f",
+   "date": "2026-11-10",
+   "minutes": 18,
+   "narrative": "Preparing trade mark application",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "1bf9b683-3239-91af-4619-1aa06f571d36",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-11-10",
+   "minutes": 150,
+   "narrative": "Drafting ESOP rules",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "08afbded-76c3-38fa-636a-5479e29f9ecb",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-11-10",
+   "minutes": 6,
+   "narrative": "Conference with client on settlement options",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "4bd4a21c-a1e3-81f9-fb1b-0902801fe30b",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-11-11",
+   "minutes": 60,
+   "narrative": "Drafting ESOP rules",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "01699af8-679b-4bba-bcfd-527b9a8ca891",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-11-11",
+   "minutes": 24,
+   "narrative": "Preparing issues list for negotiation call",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "6bd0cd12-a5ae-f8a6-bfc5-056e96619afb",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-11-11",
+   "minutes": 24,
+   "narrative": "Reviewing option grant letters",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "a445f305-c628-087d-e0aa-dabae14cbde5",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-11-11",
+   "minutes": 120,
+   "narrative": "Drafting ESOP rules",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "6eba35e0-7432-f79d-1fcc-9634a43be368",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-11-11",
+   "minutes": 36,
+   "narrative": "Due diligence: material contracts",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "b6910780-666f-0c32-c849-ed813e0dac1c",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-11-12",
+   "minutes": 150,
+   "narrative": "Reviewing draft lease",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "050842f5-7487-a00c-7b95-15936c6fba96",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-11-12",
+   "minutes": 120,
+   "narrative": "Preparing issues list for negotiation call",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "e4fd960e-2edd-27f7-df7c-758bee216a55",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-11-13",
+   "minutes": 150,
+   "narrative": "Due diligence: material contracts",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "e87f44b1-7d66-2a32-d4f5-869263826536",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-11-13",
+   "minutes": 12,
+   "narrative": "Drafting ESOP rules",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "c823802f-b759-efcf-292c-fb3437c714cf",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-11-13",
+   "minutes": 24,
+   "narrative": "Revising limitation of liability clause",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "3479b1f0-8a81-4a78-74ef-d76493166586",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-11-13",
+   "minutes": 60,
+   "narrative": "Reviewing counterparty mark-up of supply agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "57c52302-858d-5cd2-5eb2-ad7ed43861ce",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-11-13",
+   "minutes": 48,
+   "narrative": "Preparing disclosure letter",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "8387e0e4-647a-6c08-2f0d-b088af323c2d",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-11-13",
+   "minutes": 12,
+   "narrative": "Revising limitation of liability clause",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "03682cec-0fbe-b716-6651-b3c461c00cbe",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-11-16",
+   "minutes": 12,
+   "narrative": "Preparing issues list for negotiation call",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "5a24dd36-acc5-3466-b2c0-b0bca0e99efb",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-11-16",
+   "minutes": 120,
+   "narrative": "Commenting on fit-out and reinstatement provisions",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "f41e74e6-f09f-5791-6685-b4b8bdd104d7",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-11-17",
+   "minutes": 90,
+   "narrative": "Call with client on pricing and termination clauses",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "36467838-764d-4529-6457-abc6f5fa5d74",
+   "matterId": "8d116ece-1738-f7d9-3d9c-172411e20b8f",
+   "date": "2026-11-17",
+   "minutes": 18,
+   "narrative": "Clearance search review",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "a4672c0c-781a-c78f-3173-b8d9a261621f",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-11-18",
+   "minutes": 90,
+   "narrative": "Call with landlord's counsel",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "aa8173cf-5a66-d71a-2571-85b5f6bfce1a",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-11-18",
+   "minutes": 150,
+   "narrative": "Preparing issues list for negotiation call",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "200ae258-a64c-add5-8c5b-45dfc28803f8",
+   "matterId": "8d116ece-1738-f7d9-3d9c-172411e20b8f",
+   "date": "2026-11-19",
+   "minutes": 60,
+   "narrative": "Preparing trade mark application",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "604b4496-b446-78f9-4475-ee533aff076f",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-11-19",
+   "minutes": 150,
+   "narrative": "Preparing board resolutions",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "00b09f63-7b48-1ae2-2f96-781fadc70e94",
+   "matterId": "8d116ece-1738-f7d9-3d9c-172411e20b8f",
+   "date": "2026-11-19",
+   "minutes": 30,
+   "narrative": "Preparing trade mark application",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "7c23aa42-7ac3-caf8-5200-866c4d4417ea",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-11-19",
+   "minutes": 48,
+   "narrative": "Reviewing counterparty mark-up of supply agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "4d9c7671-edc1-0021-271a-d4c05cc8512e",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-11-19",
+   "minutes": 48,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "f14f10cb-c8b6-be1f-531f-98d1e7e2e607",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-11-20",
+   "minutes": 18,
+   "narrative": "Call with landlord's counsel",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "a845063a-03d6-1cbf-951b-cb26a216ed03",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-11-20",
+   "minutes": 6,
+   "narrative": "Reviewing draft lease",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "9417bb43-19fc-afba-9bb3-08bd4001bd9b",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-11-23",
+   "minutes": 18,
+   "narrative": "Drafting shareholders' agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "2715818d-c8ee-3c6e-58b0-8f1f73b3a2cf",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-11-23",
+   "minutes": 24,
+   "narrative": "Preparing issues list for negotiation call",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "fa281648-9bbd-f2ea-b022-7a15e4217251",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-11-24",
+   "minutes": 12,
+   "narrative": "Revising limitation of liability clause",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "14201d4d-87e2-3671-368d-c5bfb15adcf2",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-11-24",
+   "minutes": 60,
+   "narrative": "Reviewing counterparty mark-up of supply agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "d3b9cd98-3bf2-f108-6b46-159a43b5e670",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-11-24",
+   "minutes": 18,
+   "narrative": "Preparing disclosure letter",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "e7cc7215-7793-7b86-7bff-b6a40ef6df4f",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-11-24",
+   "minutes": 18,
+   "narrative": "Preparing disclosure letter",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "dce58d7d-997f-7df0-8a1f-78832a244cae",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-11-24",
+   "minutes": 6,
+   "narrative": "Call with client on pricing and termination clauses",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "7f6323a3-9004-8542-b225-8e5777cc40da",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-11-24",
+   "minutes": 150,
+   "narrative": "Commenting on fit-out and reinstatement provisions",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "ad0ad387-f5ea-c4c1-fffc-bff76b379413",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-11-25",
+   "minutes": 12,
+   "narrative": "Drafting shareholders' agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "054367ba-074d-b5fe-a582-6fb2a2d92973",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-11-25",
+   "minutes": 120,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "cf0061ca-5498-c004-ffbd-8d4aee7653c9",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-11-25",
+   "minutes": 12,
+   "narrative": "Coordinating signing logistics",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "08ad794c-24fd-4172-e5c6-9b8ec1d6023d",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-11-25",
+   "minutes": 24,
+   "narrative": "Preparing disclosure letter",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "a8b5c45d-dc97-b77e-182e-e0e556aeeb42",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-11-25",
+   "minutes": 36,
+   "narrative": "Due diligence: material contracts",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "35f217b0-e98e-99de-c544-5ce88ddb2bc1",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-11-26",
+   "minutes": 30,
+   "narrative": "Preparing board resolutions",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "d3a43d90-0d7f-139b-8dd4-c0f740670507",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-11-26",
+   "minutes": 30,
+   "narrative": "Research on termination for convenience",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "80f5b4a3-556e-cb72-675a-d4617e651ba5",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-11-26",
+   "minutes": 30,
+   "narrative": "Research on termination for convenience",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "1e308b51-cabd-4f53-7e00-5bd9a7913051",
+   "matterId": "8d116ece-1738-f7d9-3d9c-172411e20b8f",
+   "date": "2026-11-26",
+   "minutes": 36,
+   "narrative": "Clearance search review",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "f9061ffb-9621-a9d3-20a8-79324c99a6af",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-11-26",
+   "minutes": 150,
+   "narrative": "Reviewing correspondence and chronology",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "8b9f684a-67f1-86a2-e2b6-c50c8de63750",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-11-27",
+   "minutes": 120,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "309ff5b2-0be0-a71d-0197-05ee1bc6b08b",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-11-27",
+   "minutes": 60,
+   "narrative": "Coordinating signing logistics",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "60446ef6-9c9a-ffde-8b2c-a282e8ea1b43",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-11-30",
+   "minutes": 120,
+   "narrative": "Drafting ESOP rules",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "e056a8d5-98a7-a86f-b06a-7c91b247801d",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-11-30",
+   "minutes": 150,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "c33ea73e-a012-3246-7537-9466a2330a67",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-12-01",
+   "minutes": 18,
+   "narrative": "Reviewing counterparty mark-up of supply agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "c647ebd1-6bec-1ab7-0977-5df3de84465a",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-12-01",
+   "minutes": 12,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "4f314b00-c95a-b050-2381-91e9d2969d35",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-12-01",
+   "minutes": 90,
+   "narrative": "Due diligence: material contracts",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "6e40b885-0538-69eb-5187-b6ec08c401a1",
+   "matterId": "6513270e-269e-0d37-f2a7-4de452e6b438",
+   "date": "2026-12-02",
+   "minutes": 120,
+   "narrative": "Reviewing counterparty mark-up of supply agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "1e6cc084-d323-39ae-0a14-c57985abe2ed",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-12-02",
+   "minutes": 48,
+   "narrative": "Coordinating signing logistics",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "039e0d8b-1135-4113-724b-f80b67970ab1",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-12-02",
+   "minutes": 150,
+   "narrative": "Preparing board resolutions",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "fb14b195-a8ce-4082-f00e-60f8fe3d856b",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-12-02",
+   "minutes": 18,
+   "narrative": "Preparing disclosure letter",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "3657c7bb-78e1-9be6-a4fe-5561153a8e30",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-12-03",
+   "minutes": 18,
+   "narrative": "Reviewing term sheet",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "1f25d23d-ab5b-95f4-af0a-f748026348f7",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-12-03",
+   "minutes": 12,
+   "narrative": "Drafting shareholders' agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "46839f5b-048d-09c8-78ea-bc3a21041428",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-12-03",
+   "minutes": 120,
+   "narrative": "Reviewing draft lease",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "0cd5e3e3-ec3c-d40d-2ffa-1f86be845f95",
+   "matterId": "9531985d-5d9d-c9f8-1818-e811892f902b",
+   "date": "2026-12-03",
+   "minutes": 36,
+   "narrative": "Drafting shareholders' agreement",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "8eb7980d-a0ed-7277-4b0b-708d1594011e",
+   "matterId": "36f675cc-81e7-4ef5-e8e2-5d940ed90475",
+   "date": "2026-12-03",
+   "minutes": 60,
+   "narrative": "Preparing board resolutions",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "02eb2c86-082f-1a43-b79b-14f30d7b2ea8",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-12-04",
+   "minutes": 6,
+   "narrative": "Reviewing draft lease",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "1465f233-9e43-e933-d13d-6b96afc79745",
+   "matterId": "6b0d549b-6f03-675a-1600-a35a099950d8",
+   "date": "2026-12-04",
+   "minutes": 48,
+   "narrative": "Commenting on fit-out and reinstatement provisions",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "dc685e91-f52b-c655-2a7e-c80699a16b9e",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-12-04",
+   "minutes": 60,
+   "narrative": "Reviewing correspondence and chronology",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  },
+  {
+   "id": "70503308-ba4e-e77a-9330-ca45f2e1eecd",
+   "matterId": "d23f0824-128b-2f33-0c5c-7fd0a6a3a450",
+   "date": "2026-12-04",
+   "minutes": 60,
+   "narrative": "Drafting letter of demand",
+   "createdAt": "2026-12-04T10:00:00.000Z",
+   "updatedAt": "2026-12-04T10:00:00.000Z"
+  }
+ ],
+ "draft": null
+}

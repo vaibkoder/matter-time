@@ -1,0 +1,10 @@
+# macOS
+.DS_Store
+
+# Never commit real time data or timesheets.
+# Matter Time data files and backups are JSON; only the fictional sample is allowed.
+*.json
+!examples/sample-backup.json
+*.xlsx
+*.xls
+*.csv
