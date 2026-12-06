@@ -2,6 +2,8 @@
 
 A private, offline time ledger for lawyers. Record time against matters in minutes, tidy up entries before billing, import existing Excel timesheets, and see where your hours went. It's a single HTML file: no server, no build step, no tracking.
 
+**[Try it live →](https://vaibkoder.github.io/matter-time/)**
+
 ![Time entries view](docs/screenshot-entries.png)
 
 ## Why
@@ -43,7 +45,7 @@ Fee earners record time all day, but firm billing systems are often slow to sear
 
 ## Try it
 
-1. Download `index.html` and open it in a modern browser. Chrome or Edge is recommended for the data-file autosave feature.
+1. Open the [live version](https://vaibkoder.github.io/matter-time/), or download `index.html` and open it in a modern browser. Chrome or Edge is recommended for the data-file autosave feature.
 2. To explore with demo data, go to **Save & backup**, choose **Restore JSON backup** and pick [`examples/sample-backup.json`](examples/sample-backup.json). Everything in it is fictional.
 
 ## Tech notes
